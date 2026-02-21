@@ -1,0 +1,11 @@
+Model Information:
+* title:	CNC Milling Machine
+* source:	https://sketchfab.com/3d-models/cnc-milling-machine-318e0c1f28fb4ac49c90e0bce947f786
+* author:	ambivalentBear (https://sketchfab.com/ambivalentBear)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "CNC Milling Machine" (https://sketchfab.com/3d-models/cnc-milling-machine-318e0c1f28fb4ac49c90e0bce947f786) by ambivalentBear (https://sketchfab.com/ambivalentBear) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

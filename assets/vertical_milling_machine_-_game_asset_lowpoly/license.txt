@@ -1,0 +1,11 @@
+Model Information:
+* title:	Vertical Milling Machine - Game Asset Lowpoly
+* source:	https://sketchfab.com/3d-models/vertical-milling-machine-game-asset-lowpoly-e9422bc85b8c4a73b385fc6755fdfec9
+* author:	kane_sk06 (https://sketchfab.com/kanesk06)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Vertical Milling Machine - Game Asset Lowpoly" (https://sketchfab.com/3d-models/vertical-milling-machine-game-asset-lowpoly-e9422bc85b8c4a73b385fc6755fdfec9) by kane_sk06 (https://sketchfab.com/kanesk06) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
